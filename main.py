@@ -3,7 +3,7 @@ from pathlib import Path
 
 LINE = (
     "The restore worked perfectly, and that was the horror: for eleven months "
-    "we had been backing up an empty database, and production had just been dropped."
+    "our flawless backups had copied an empty database, and production had just been dropped."
 )
 
 
